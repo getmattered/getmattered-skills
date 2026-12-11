@@ -1,7 +1,7 @@
 {
   "name": "getmattered-skills",
   "displayName": "GetMattered skills",
-  "version": "1.23.0",
+  "version": "1.24.0",
   "description": "The workflow skills of the GetMattered MCP server: find matching jobs, apply on the employer's own hiring system, review and send, track applications, answer recruiters, follow up and prepare for interviews.",
   "author": {
     "name": "GetMattered",
@@ -14,15 +14,12 @@
     "./skills/apply-to-a-job",
     "./skills/build-resume-document",
     "./skills/find-matching-jobs",
-    "./skills/follow-up-on-applications",
     "./skills/handle-recruiter-replies",
-    "./skills/manage-saved-searches",
     "./skills/prepare-for-interview",
     "./skills/review-and-send",
     "./skills/setup-job-search",
     "./skills/tailor-for-a-job",
     "./skills/track-applications",
-    "./skills/translate-resume",
     "./skills/using-getmattered",
     "./skills/write-cover-letter"
   ]
